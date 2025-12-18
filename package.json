@@ -1,0 +1,16 @@
+{
+  "name": "form-validator",
+  "version": "1.0.0",
+  "description": "TypeScript form validator",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.5",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.6.3"
+  }
+}
